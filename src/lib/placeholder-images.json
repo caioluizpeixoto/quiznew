@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "mariana-castro",
+      "description": "Profile picture of Mariana Castro",
+      "imageUrl": "https://i.postimg.cc/FFYLJKnG/Captura-de-tela-2025-10-01-200723.png",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "fernanda-oliveira",
+      "description": "Profile picture of Fernanda Oliveira",
+      "imageUrl": "https://i.ibb.co/J1JSY0n/Captura-de-tela-2025-10-01-201147.png",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "camila-ribeiro",
+      "description": "Profile picture of Camila Ribeiro",
+      "imageUrl": "https://i.ibb.co/67rrs1zK/Captura-de-tela-2025-10-01-201033.png",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "patricia-gomes",
+      "description": "Profile picture of Patrícia Gomes",
+      "imageUrl": "https://i.ibb.co/XkS5H9Mj/Captura-de-tela-2025-10-01-201003.png",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "juliana-fernandes",
+      "description": "Profile picture of Juliana Fernandes",
+      "imageUrl": "https://i.postimg.cc/L4J1Zs00/Captura-de-tela-2025-10-01-200754.png",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "ana-paula-souza",
+      "description": "Profile picture of Ana Paula Souza",
+      "imageUrl": "https://i.postimg.cc/pVmFnd1G/Captura-de-tela-2025-10-01-200855.png",
+      "imageHint": "woman portrait"
+    }
+  ]
+}
